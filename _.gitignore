@@ -1,0 +1,6 @@
+# Never commit secrets
+.env
+*.key
+# Generated / local files
+__pycache__/
+.ipynb_checkpoints/
